@@ -1,0 +1,20 @@
+Chain PREROUTING (policy ACCEPT 282 packets, 20324 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:21 to:192.168.50.2:21
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpts:50000:50010 to:192.168.50.2:50000-50010
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:21 to:192.168.50.2:21
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpts:50000:50010 to:192.168.50.2:50000-50010
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:21 to:192.168.50.2:21
+    0     0 DNAT       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpts:50000:50010 to:192.168.50.2:50000-50010
+
+Chain INPUT (policy ACCEPT 107 packets, 4708 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 11 packets, 885 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+   11   885 MASQUERADE  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 MASQUERADE  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 MASQUERADE  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
